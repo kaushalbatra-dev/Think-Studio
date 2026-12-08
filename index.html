@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Think Studio | IT Consulting & Technology Advisory</title>
+  <meta name="description" content="Think Studio is an IT consultancy helping organisations plan, build and secure the technology they run on: cloud, cybersecurity, software and data & AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Think Studio home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M9 11h14M16 11v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="22" r="2.2" fill="#7FA6FF"/></svg>
+        </span>
+        <span class="brand__name">Think Studio</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary btn--sm nav__cta">Book a consultation</a>
+
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn--primary">Book a consultation</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="shader shader--hero" data-mode="light" aria-hidden="true"></canvas>
+      <div class="hero__fade" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow reveal">IT consulting &amp; technology advisory</p>
+        <h1 id="hero-title" class="hero__title reveal">
+          Technology decisions,<br />made with <span class="text-accent">clarity.</span>
+        </h1>
+        <p class="hero__lead reveal">
+          Think Studio helps growing organisations plan, build and secure the technology they run on.
+          Senior consultants, vendor-neutral advice and delivery you can measure.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--primary">Book a consultation
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#services" class="btn btn--ghost">Explore services</a>
+        </div>
+
+        <div class="hero__card reveal" aria-label="Recent outcome">
+          <span class="hero__card-tag">Recent outcome</span>
+          <strong>38% lower cloud spend</strong>
+          <span>for a regional bank, within six months of migration.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST / LOGOS ===================== -->
+    <!-- PLACEHOLDER: replace these fictional names with real client logos (SVG) -->
+    <section class="logos" aria-label="Clients we work with">
+      <div class="container logos__inner">
+        <p class="logos__label">Trusted by teams in finance, healthcare, retail and the public sector</p>
+        <div class="logos__track">
+          <div class="logos__row">
+            <span class="logo-word">Northwind<em>Bank</em></span>
+            <span class="logo-word logo-word--serif">Meridian</span>
+            <span class="logo-word">HELIX<em>health</em></span>
+            <span class="logo-word logo-word--mono">atlas/retail</span>
+            <span class="logo-word">Crestline</span>
+            <span class="logo-word logo-word--serif">Oakridge&nbsp;Group</span>
+            <span class="logo-word">VANTA<em>logistics</em></span>
+          </div>
+          <div class="logos__row" aria-hidden="true">
+            <span class="logo-word">Northwind<em>Bank</em></span>
+            <span class="logo-word logo-word--serif">Meridian</span>
+            <span class="logo-word">HELIX<em>health</em></span>
+            <span class="logo-word logo-word--mono">atlas/retail</span>
+            <span class="logo-word">Crestline</span>
+            <span class="logo-word logo-word--serif">Oakridge&nbsp;Group</span>
+            <span class="logo-word">VANTA<em>logistics</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <!-- PLACEHOLDER: replace with real numbers -->
+    <section class="stats" aria-label="Think Studio in numbers">
+      <div class="container stats__grid">
+        <div class="stat reveal"><span class="stat__num" data-count="150" data-suffix="+">0</span><span class="stat__label">Projects delivered</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="12" data-suffix=" yrs">0</span><span class="stat__label">Average consultant experience</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="40" data-suffix="+">0</span><span class="stat__label">Certified specialists</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="97" data-suffix="%">0</span><span class="stat__label">Client retention</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">What we do</p>
+          <h2 id="services-title" class="section__title reveal">Four practices. One accountable partner.</h2>
+          <p class="section__lead reveal">From strategy to run, we cover the technology that matters most to your business, and we stay until it works.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__media"><img src="https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?auto=format&fit=crop&w=900&q=75" alt="Server room aisle with equipment racks" loading="lazy" /></div>
+            <div class="service__body">
+              <span class="service__num">01</span>
+              <h3>Cloud &amp; Infrastructure</h3>
+              <p>Migrate, modernise and run cloud platforms that are reliable, secure and sized to what you actually use.</p>
+              <ul class="ticks">
+                <li>Cloud readiness &amp; migration</li>
+                <li>DevOps, CI/CD &amp; automation</li>
+                <li>Cost optimisation (FinOps)</li>
+              </ul>
+              <a href="#contact" class="link-arrow" data-service="Cloud & Infrastructure">Discuss cloud</a>
+            </div>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__media"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=75" alt="Close-up of illuminated circuitry" loading="lazy" /></div>
+            <div class="service__body">
+              <span class="service__num">02</span>
+              <h3>Cybersecurity</h3>
+              <p>Understand your risk, close the gaps and meet the standards your clients and regulators expect.</p>
+              <ul class="ticks">
+                <li>Security audits &amp; penetration testing</li>
+                <li>ISO 27001, SOC 2 &amp; GDPR readiness</li>
+                <li>Identity &amp; zero-trust architecture</li>
+              </ul>
+              <a href="#contact" class="link-arrow" data-service="Cybersecurity">Discuss security</a>
+            </div>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__media"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=75" alt="Product team collaborating around laptops" loading="lazy" /></div>
+            <div class="service__body">
+              <span class="service__num">03</span>
+              <h3>Software &amp; Product Build</h3>
+              <p>Design and build web, mobile and internal platforms, or modernise the legacy systems you can't switch off.</p>
+              <ul class="ticks">
+                <li>Custom web &amp; mobile applications</li>
+                <li>Legacy modernisation</li>
+                <li>APIs &amp; systems integration</li>
+              </ul>
+              <a href="#contact" class="link-arrow" data-service="Software & Product Build">Discuss a build</a>
+            </div>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__media"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=75" alt="Analytics dashboard on a laptop screen" loading="lazy" /></div>
+            <div class="service__body">
+              <span class="service__num">04</span>
+              <h3>Data &amp; AI</h3>
+              <p>Turn scattered data into decisions, and put AI to work where it pays off: safely, measurably and at scale.</p>
+              <ul class="ticks">
+                <li>Data platforms &amp; analytics</li>
+                <li>AI strategy &amp; use-case delivery</li>
+                <li>Process automation</li>
+              </ul>
+              <a href="#contact" class="link-arrow" data-service="Data & AI">Discuss data &amp; AI</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== APPROACH ===================== -->
+    <section class="section section--soft" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">How we work</p>
+            <h2 id="approach-title" class="section__title reveal">A clear path from question to outcome.</h2>
+          </div>
+          <p class="section__lead reveal">Every engagement follows the same four stages, with a named lead, fixed checkpoints and results agreed up front.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Discover</h3>
+            <p>Workshops and a technical review to map where you are, what it costs and where the risk sits.</p>
+            <span class="step__time">1–2 weeks</span>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>A prioritised roadmap and target architecture, with costs, timelines and success measures.</p>
+            <span class="step__time">2–4 weeks</span>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Deliver</h3>
+            <p>Senior-led teams build in short cycles, with working results shown every two weeks.</p>
+            <span class="step__time">Agile sprints</span>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Run &amp; improve</h3>
+            <p>Managed support, knowledge transfer and quarterly reviews to keep improving after go-live.</p>
+            <span class="step__time">Ongoing</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== CASE STUDIES ===================== -->
+    <!-- PLACEHOLDER: replace with real client stories -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">Selected work</p>
+            <h2 id="work-title" class="section__title reveal">Results our clients can measure.</h2>
+          </div>
+          <a href="#contact" class="btn btn--ghost reveal">Discuss your project</a>
+        </div>
+
+        <div class="cases">
+          <article class="case case--feature reveal">
+            <div class="case__media"><img src="https://images.unsplash.com/photo-1501324682324-0d8d7c4b9706?auto=format&fit=crop&w=1400&q=75" alt="Glass office tower seen from below" loading="lazy" /></div>
+            <div class="case__body">
+              <span class="tag">Financial services · Cloud</span>
+              <h3>Moving a regional bank's core workloads to the cloud, with zero downtime.</h3>
+              <div class="case__metric"><strong>38%</strong><span>lower infrastructure spend in six months</span></div>
+            </div>
+          </article>
+
+          <article class="case reveal">
+            <div class="case__media"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=75" alt="Team reviewing a plan at a whiteboard" loading="lazy" /></div>
+            <div class="case__body">
+              <span class="tag">Healthcare · Cybersecurity</span>
+              <h3>ISO 27001 certification for a hospital network in 14 weeks.</h3>
+              <div class="case__metric"><strong>0</strong><span>major findings at audit</span></div>
+            </div>
+          </article>
+
+          <article class="case reveal">
+            <div class="case__media"><img src="https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?auto=format&fit=crop&w=900&q=75" alt="Two engineers working on code at monitors" loading="lazy" /></div>
+            <div class="case__body">
+              <span class="tag">Retail · Data &amp; AI</span>
+              <h3>Demand forecasting that cut overstock across 120 stores.</h3>
+              <div class="case__metric"><strong>21%</strong><span>less excess inventory</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT / WHY ===================== -->
+    <section class="section section--soft" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__media reveal">
+          <img src="https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?auto=format&fit=crop&w=1200&q=75" alt="Consultants in a meeting around a conference table" loading="lazy" />
+          <div class="about__badge">
+            <strong>Vendor-neutral</strong>
+            <span>We recommend what fits, not what we resell.</span>
+          </div>
+        </div>
+        <div class="about__body">
+          <p class="eyebrow reveal">Why Think Studio</p>
+          <h2 id="about-title" class="section__title reveal">The thinking of a global firm. The attention of a studio.</h2>
+          <p class="section__lead reveal">We started Think Studio to give growing organisations the calibre of advice usually reserved for the largest enterprises, without the layers, the jargon or the lock-in.</p>
+          <ul class="pillars">
+            <li class="reveal">
+              <h3>Senior-led, always</h3>
+              <p>The people who scope your project are the people who deliver it.</p>
+            </li>
+            <li class="reveal">
+              <h3>Outcomes, not hours</h3>
+              <p>We agree on measurable results before work begins, and report against them.</p>
+            </li>
+            <li class="reveal">
+              <h3>Certified across platforms</h3>
+              <p>AWS, Microsoft Azure, Google Cloud, ISO 27001 lead auditors and more.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <!-- PLACEHOLDER: replace with real client quotes -->
+    <section class="section" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Client voices</p>
+          <h2 id="quotes-title" class="section__title reveal">What working with us feels like.</h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>“Think Studio gave us a plan our board understood and a team that delivered it on time. That combination is rare.”</blockquote>
+            <figcaption><span class="avatar">AR</span><span><strong>Anita Rao</strong><br />CIO, Northwind Bank</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“They challenged our assumptions, then backed every recommendation with numbers. Our security posture has never been stronger.”</blockquote>
+            <figcaption><span class="avatar">DM</span><span><strong>Daniel Mercer</strong><br />Head of IT, Helix Health</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“Senior people, no hand-offs, clear weekly progress. It felt like an extension of our own team.”</blockquote>
+            <figcaption><span class="avatar">SK</span><span><strong>Sara Khan</strong><br />COO, Atlas Retail</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA BAND (shader) ===================== -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <canvas class="shader shader--band" data-mode="dark" aria-hidden="true"></canvas>
+      <div class="container cta-band__inner">
+        <h2 id="cta-title" class="reveal">Have a technology decision on the table?</h2>
+        <p class="reveal">Book a free 30-minute consultation with a senior consultant. No sales pitch, just a clear next step.</p>
+        <a href="#contact" class="btn btn--light reveal">Book a consultation</a>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__info">
+          <p class="eyebrow reveal">Contact</p>
+          <h2 id="contact-title" class="section__title reveal">Let's talk about what you're building.</h2>
+          <p class="section__lead reveal">Tell us a little about your challenge. A senior consultant will reply within one business day.</p>
+
+          <!-- PLACEHOLDER: replace with real contact details -->
+          <ul class="contact__list reveal">
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 6h16v12H4z M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <span><small>Email</small><a href="mailto:hello@thinkstudio.example">hello@thinkstudio.example</a></span>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6.5 3.5h3l1.5 4-2 1.2a11 11 0 0 0 6.3 6.3l1.2-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <span><small>Phone</small><a href="tel:+10000000000">+1 (000) 000-0000</a></span>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              <span><small>Office</small>Business District, Your City</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+              <span class="field__error">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <span class="field__error">Please enter a valid email.</span>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="service">Service of interest</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option>Cloud &amp; Infrastructure</option>
+                <option>Cybersecurity</option>
+                <option>Software &amp; Product Build</option>
+                <option>Data &amp; AI</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="field__error">Please add a short message.</span>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            <span>I agree to Think Studio contacting me about this enquiry.</span>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Send enquiry</button>
+          <p class="form__success" role="status" hidden>Thank you. A senior consultant will be in touch within one business day.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand brand--footer" aria-label="Think Studio home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M9 11h14M16 11v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="22" r="2.2" fill="#7FA6FF"/></svg>
+          </span>
+          <span class="brand__name">Think Studio</span>
+        </a>
+        <p>IT consulting and technology advisory for organisations that want clarity before they commit.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Cloud &amp; Infrastructure</a></li>
+          <li><a href="#services">Cybersecurity</a></li>
+          <li><a href="#services">Software &amp; Product Build</a></li>
+          <li><a href="#services">Data &amp; AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="#" aria-label="Think Studio on LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Think Studio on X">X / Twitter</a></li>
+          <li><a href="#" aria-label="Think Studio on YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Think Studio. All rights reserved.</span>
+      <span class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></span>
+    </div>
+  </footer>
+
+  <script src="js/shader.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

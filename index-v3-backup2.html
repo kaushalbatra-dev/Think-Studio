@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Think Studio | Technology Consulting</title>
+  <meta name="description" content="Think Studio is a technology consultancy that stays with you. Ongoing advice in AI, embedded, telecom, cloud, security and digital transformation, from first plan to live system." />
+  <link rel="icon" href="assets/logo-gradient.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://videos.pexels.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Think Studio home">
+        <img class="logo-c" src="assets/logo-gradient.svg" alt="Think Studio" width="150" height="22" />
+        <img class="logo-w" src="assets/logo-white.svg" alt="" width="150" height="22" />
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#about">Who we are</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#how">How it works</a>
+      </nav>
+      <a href="#contact" class="btn btn--primary btn--sm nav__cta">Talk to us</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu">
+      <a href="#about">Who we are</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Talk to us</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= 1. HERO: full-bleed video ================= -->
+    <section class="hero" id="hero" data-nav="dark">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Video: Pexels #3252780 (free licence). Swap for the firm's own footage when available. -->
+        <video id="hero-video" autoplay muted loop playsinline preload="auto"
+          poster="https://images.unsplash.com/photo-1622675363311-3e1904dc1885?auto=format&fit=crop&w=2000&q=70">
+          <source src="https://videos.pexels.com/video-files/3252780/3252780-hd_1920_1080_25fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title" id="hero-title">Consultation for your<br /> next technology<br /> decision.</h1>
+          <p class="hero__lead">Senior consultants who help you decide, then plan, build and run it with you.</p>
+          <div class="hero__ctas">
+            <a href="#contact" class="btn btn--primary">Talk to a consultant</a>
+            <a href="#expertise" class="btn btn--ghost">Our expertise <span class="arr">→</span></a>
+          </div>
+        </div>
+      </div>
+      <button class="hero__pause" id="hero-pause" aria-label="Pause background video"><span class="i-pause"></span></button>
+    </section>
+
+    <!-- ================= 2. WHO WE ARE ================= -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <p class="eyebrow">Who we are</p>
+        <p class="about__text" id="about-text">We are consultants and engineers in one team. We help companies plan, build, test and run technology, and we only advise on work we have delivered ourselves.</p>
+
+        <div class="about__grid">
+          <figure class="about__media">
+            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1400&q=75" alt="Consultants talking with a client around a meeting table" loading="lazy" />
+          </figure>
+          <div class="about__body">
+            <h2 class="about__h">What we do</h2>
+            <ul class="does">
+              <li><b>Advise</b><span>Strategy, architecture and modernization plans you can cost and act on.</span></li>
+              <li><b>Design &amp; build</b><span>Designers and engineers shipping products in short, steady cycles.</span></li>
+              <li><b>Assure</b><span>Automation, performance, security and device testing on every release.</span></li>
+              <li><b>Run &amp; sustain</b><span>Monitoring, support and upgrades that keep systems healthy.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. TECHNOLOGY EXPERTISE (6 cards) ================= -->
+    <section class="xp" id="expertise">
+      <div class="wrap">
+        <header class="bhead">
+          <p class="eyebrow">Technology expertise</p>
+          <h2 class="big-title"><span class="ln"><span>How Think Studio</span></span><span class="ln"><span><em>delivers</em> value.</span></span></h2>
+          <p class="bhead__lead">Six practices, one team. The people who advise you are the people who build and run it.</p>
+        </header>
+        <div class="xgrid">
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=75" alt="Network engineer patching cables in a telecom rack" loading="lazy" /></div>
+            <h3>Telecom &amp; Networking</h3>
+            <p>Networks and wireless products that stay up, from the 5G core to the device in your hand.</p>
+            <p class="xcard__tags">5G Core &amp; O-RAN · IP networking · Routing &amp; switching · Wi-Fi · Bluetooth</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=75" alt="Engineer working on a circuit board inside a device" loading="lazy" /></div>
+            <h3>Embedded Engineering</h3>
+            <p>From first silicon and board bring-up to production releases and updates for devices already in the field.</p>
+            <p class="xcard__tags">Board bring-up · Linux, Yocto &amp; Android BSP · Drivers &amp; firmware · OTA updates</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&q=75" alt="Engineer with a laptop walking past server racks in a data centre" loading="lazy" /></div>
+            <h3>Cloud &amp; Site Reliability</h3>
+            <p>Cloud platforms on AWS and Azure that scale, stay up and cost what you planned.</p>
+            <p class="xcard__tags">Cloud system design · Migration · DevOps &amp; SRE · Monitoring</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1528953030358-b0c7de371f1f?auto=format&fit=crop&w=1200&q=75" alt="Technician working with a device on a factory floor" loading="lazy" /></div>
+            <h3>Digital Transformation</h3>
+            <p>Connect factories, sites and assets so people can see what is happening and act on it.</p>
+            <p class="xcard__tags">Digital twins · IoT · Industrial &amp; enterprise apps · Asset tracking</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1581091226507-ca552def2daf?auto=format&fit=crop&w=1200&q=75" alt="Engineer reviewing model results on a laptop in a lab" loading="lazy" /></div>
+            <h3>Artificial Intelligence</h3>
+            <p>AI that does real work: agents that handle tasks, assistants grounded in your data and cameras that understand what they see.</p>
+            <p class="xcard__tags">Agentic AI · Edge AI · Computer vision · LLM solutions</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=75" alt="Person signing in on a phone while working on a laptop" loading="lazy" /></div>
+            <h3>Cyber Security &amp; Data Privacy</h3>
+            <p>Security and privacy designed in from the start, then tested on every release.</p>
+            <p class="xcard__tags">Threat modelling · Vulnerability testing · Identity &amp; access · Data privacy</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3b. AI SDLC ASSESSMENT ================= -->
+    <section class="assess" id="assess" data-nav="dark">
+      <div class="wrap assess__inner">
+        <div class="sdlc" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="sdlc__svg">
+            <circle class="sdlc__orbit" cx="100" cy="100" r="96" />
+            <circle class="sdlc__track" cx="100" cy="100" r="78" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(-87 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(-27 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(33 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(93 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(153 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(213 100 100)" />
+          </svg>
+            <span class="sdlc__s" style="--a:30deg">Plan</span>
+            <span class="sdlc__s" style="--a:90deg">Design</span>
+            <span class="sdlc__s" style="--a:150deg">Code</span>
+            <span class="sdlc__s" style="--a:210deg">Test</span>
+            <span class="sdlc__s" style="--a:270deg">Release</span>
+            <span class="sdlc__s" style="--a:330deg">Operate</span>
+          <span class="sdlc__c">AI<br />SDLC</span>
+        </div>
+        <div class="assess__text">
+          <p class="eyebrow">AI SDLC assessment</p>
+          <h2 class="assess__title">How mature is<br /> your <em>AI SDLC?</em></h2>
+          <p class="assess__lead">We review how your teams use AI to plan, build, test and release software, then show you what to improve first. It starts with a conversation.</p>
+          <a href="#contact" class="btn btn--primary assess__btn">Talk to us <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. HOW WE WORK WITH YOU (ongoing) ================= -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <header class="bhead">
+          <p class="eyebrow">How it works</p>
+          <h2 class="big-title"><span class="ln"><span>Consulting that</span></span><span class="ln"><span><em>continues.</em></span></span></h2>
+          <p class="bhead__lead">Not a one-off meeting. We stay involved from the first conversation to the system in production, and after.</p>
+        </header>
+        <ol class="steps">
+          <li class="step"><span class="step__n">01</span><h3>Understand</h3><p>We learn your business, your systems and the problem you want solved.</p></li>
+          <li class="step"><span class="step__n">02</span><h3>Plan</h3><p>Options, costs and risks in writing, with a plan your team can act on.</p></li>
+          <li class="step"><span class="step__n">03</span><h3>Build and launch</h3><p>Our engineers deliver the plan with your team, in short, visible cycles.</p></li>
+          <li class="step"><span class="step__n">04</span><h3>Review and improve</h3><p>Regular reviews keep the advice current as your business and technology change.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 5. WHAT YOU CAN EXPECT ================= -->
+    <section class="expect" id="expect" data-nav="dark">
+      <div class="wrap">
+        <header class="bhead">
+          <p class="eyebrow">Working with us</p>
+          <h2 class="big-title"><span class="ln"><span>What you can</span></span><span class="ln"><span><em>expect.</em></span></span></h2>
+        </header>
+        <!-- PLACEHOLDER: review with management -->
+        <div class="promises">
+          <article class="promise">
+            <h3>A senior specialist, not a salesperson.</h3>
+            <p>You speak to someone who has done this work in production, in your area.</p>
+          </article>
+          <article class="promise">
+            <h3>Independent advice.</h3>
+            <p>We recommend what fits. If one of our platforms is right, we say so and explain the alternatives.</p>
+          </article>
+          <article class="promise">
+            <h3>Private from the first call.</h3>
+            <p>We are happy to sign an NDA before we talk.</p>
+          </article>
+          <article class="promise">
+            <h3>The same team, start to finish.</h3>
+            <p>The consultant who plans the work stays with you while it is built, launched and run.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="contact__grid">
+        <div class="contact__media">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=75" alt="Consultants working through a plan with a client team" loading="lazy" />
+        </div>
+
+        <div class="contact__formwrap">
+          <header class="contact__head">
+            <p class="eyebrow">Contact us</p>
+            <h2 class="big-title big-title--sm"><span class="ln"><span>Talk to a</span></span><span class="ln"><span><em>consultant.</em></span></span></h2>
+            <p class="sec-lead">Tell us what you're working on. We reply within one working day.</p>
+          </header>
+
+          <form class="form" id="form" novalidate>
+            <div class="form__grid">
+              <label class="field"><span>Name *</span><input id="f-first" name="name" autocomplete="name" required /></label>
+              <label class="field"><span>Work email *</span><input id="f-email" name="email" type="email" autocomplete="email" required /></label>
+              <label class="field"><span>Company</span><input id="f-company" name="company" autocomplete="organization" /></label>
+              <label class="field"><span>Topic</span>
+                <select id="f-topic" name="topic">
+                  <option>Not sure yet</option>
+                  <option>Telecom &amp; networking</option>
+                  <option>Embedded engineering</option>
+                  <option>Cloud &amp; site reliability</option>
+                  <option>Digital transformation</option>
+                  <option>Artificial intelligence</option>
+                  <option>Cyber security &amp; data privacy</option>
+                </select>
+              </label>
+              <label class="field field--wide"><span>What would you like to discuss? *</span><textarea id="f-msg" name="message" rows="3" required></textarea></label>
+            </div>
+            <div class="form__foot">
+              <button type="submit" class="btn btn--primary">Send message <span class="arr">→</span></button>
+              <p class="form__note">We'll only use your details to reply. <a href="#">Privacy policy</a></p>
+            </div>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="sent" id="sent" hidden tabindex="-1">
+            <span class="sent__tick" aria-hidden="true"></span>
+            <h3 id="sent-title">Thank you.</h3>
+            <p id="sent-text">We'll reply within one working day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" data-nav="blue">
+    <div class="wrap footer__top">
+      <h2 class="big-title footer__title"><span class="ln"><span>Planning your next</span></span><span class="ln"><span>technology <em>step?</em></span></span></h2>
+      <p class="footer__lead">Write to us. A specialist in your area will reply within one working day.</p>
+    </div>
+
+    <div class="wrap">
+      <!-- PLACEHOLDER email -->
+      <a href="mailto:hello@thinkstudio.example" class="footer__mail">
+        <span class="footer__mail-t">hello@thinkstudio.example</span>
+        <span class="footer__circle" aria-hidden="true"><i>→</i></span>
+      </a>
+    </div>
+
+    <div class="footer__mark" aria-hidden="true">
+      <img src="assets/logo-white.svg" alt="" class="footer__logo" />
+    </div>
+
+    <div class="wrap footer__bottom">
+      <span>© 2026 Think Studio</span>
+      <span class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">LinkedIn</a></span>
+      <a href="#top" class="footer__up">Back to top <span class="footer__upc" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

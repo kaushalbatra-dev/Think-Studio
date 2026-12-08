@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Think Studio | Technology Consulting</title>
+  <meta name="description" content="Think Studio is a technology consultancy that stays with you. Ongoing advice in AI, embedded, telecom, cloud, security and digital transformation, from first plan to live system." />
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAzLjk2IDIwMy40OSIgd2lkdGg9IjE0MDMuOTYiIGhlaWdodD0iMjAzLjQ5Ij48dGl0bGU+dGhpbmsgc3R1ZGlvPC90aXRsZT48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIxNTQ0LjI3IiB5MT0iMCIgeDI9Ii0yMjYuNjUiIHkyPSIwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzZGQkY0QSIvPjxzdG9wIG9mZnNldD0iMC40IiBzdG9wLWNvbG9yPSIjNTE4RUM2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDM1REFBIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNnKSIgZD0iTTUzLjM0IDkxLjg1VjE1Mi42MUM1My4zNCAxNjMuMDcgNjAuMjEgMTY4LjAxIDczLjY5IDE2OC4wMUg5NC4zMVYyMDAuMThINzEuMjFDNDMuMTYzMyAyMDAuMTggMjkuMTQgMTg2LjcwNyAyOS4xNCAxNTkuNzZWOTEuODVIMFY1OS45NkgyOS4xNFYyNS4zMUw1My4zNCAxOC43MlY1OS45Nkg5Ny4wNlY5MS44NUg1My4zNFpNMjQ1LjU0IDExMS45MlYyMDAuMThIMjIxLjM0VjEyMi4wOUMyMjEuMzQgMTAyLjAxIDIwNC44NCA4OS4xIDE3OS44MiA4OS4xQzE1NC44IDg5LjEgMTM2LjM4IDEwMi4zIDEzNi4zOCAxMjIuNjNWMjAwLjE4SDExMS45MVYyLjIxSDEzNi4zOFY5MS4zQzE0Ni44MyA2OS4wMyAxNjUuNTIgNTYuNjYgMTkwIDU2LjY2QzIyMy4yNyA1Ni42NiAyNDUuNTQgNzguNjYgMjQ1LjU0IDExMS45M1YxMTEuOTJaTTI1OS41NiAxOC4xNkMyNTkuNTYgNy45NyAyNjguMzYgMCAyODAuNDYgMEMyOTIuNTYgMCAzMDEuMDggNy45NyAzMDEuMDggMTguMTZDMzAxLjA4IDI4LjM1IDI5Mi4yOCAzNi4wMyAyODAuNDYgMzYuMDNDMjY4LjY0IDM2LjAzIDI1OS41NiAyOC4zMiAyNTkuNTYgMTguMTZaTTI2OC4wOCA1OS45NEgyOTIuNTVWMjAwLjE3SDI2OC4wOFY1OS45NFpNNDUwLjkzIDExMS45MlYyMDAuMThINDI2LjczVjEyMi4wOUM0MjYuNzMgMTAyLjAxIDQxMC4yMyA4OS4xIDM4NS4yMSA4OS4xQzM2MC4xOSA4OS4xIDM0MS43NyAxMDIuMyAzNDEuNzcgMTIyLjYzVjIwMC4xOEgzMTcuM1Y1OS45NEgzNDEuNzdWOTAuNDdDMzUyLjIyIDY4Ljc0IDM3MC45MSA1Ni42NSAzOTUuMzkgNTYuNjVDNDI4LjY2IDU2LjY1IDQ1MC45MyA3OC42NSA0NTAuOTMgMTExLjkyWk01MjEuMDUgMTQyLjE2TDQ5Ny45NSAxNTkuMlYyMDAuMTdINDczLjQ4VjIuMjFINDk3Ljk1VjExNi41OUg1MDRMNTYyLjI5IDU5Ljk0SDYwNC4zNkw1NDAuMjkgMTI1LjExTDYwNi4yOCAyMDAuMTdINTc0LjM5TDUyMS4wNSAxNDIuMTZaTTY1Ni44OCAxNTQuODFINjgxLjA4QzY4MS4wOCAxNjUuMjYgNjk3LjMgMTcyLjk2IDcyMC4xMiAxNzIuOTZDNzQyLjk0IDE3Mi45NiA3NTguNjEgMTY2LjkxIDc1OC42MSAxNTguMzhDNzU4LjYxIDE0OS4zMSA3NDEuODQgMTQ1LjQ2IDcxMy43OSAxNDEuODhDNjgyLjk5IDEzOC4wNCA2NTkuMzUgMTI1LjExIDY1OS4zNSA5OS41NEM2NTkuMzUgNzIuMDQgNjg2LjU3IDU2LjY1IDcxOS41NyA1Ni42NUM3NTUuMDQgNTYuNjUgNzgwLjYxIDc2LjcxIDc4MC42MSAxMDMuMzhINzU2LjE0Qzc1Ni4xNCA5NC4wNCA3NDEuMDIgODcuMTcgNzE5LjU3IDg3LjE3QzY5OC4xMiA4Ny4xNyA2ODMuODIgOTIuNjcgNjgzLjgyIDEwMC42NUM2ODMuODIgMTA4LjYzIDY5OS40OSAxMTMuMDIgNzI3LjgxIDExNi44NkM3NTcuNzggMTIwLjcyIDc4My4wOCAxMzIuNTQgNzgzLjA4IDE1OC45M0M3ODMuMDggMTg3LjI1IDc1NS4zMSAyMDMuNDcgNzE5Ljg0IDIwMy40N0M2ODQuMzcgMjAzLjQ3IDY1Ni44OCAxODIuMyA2NTYuODggMTU0LjhWMTU0LjgxWk04MzcuMjYgOTEuODVWMTUyLjYxQzgzNy4yNiAxNjMuMDcgODQ0LjEzIDE2OC4wMSA4NTcuNjEgMTY4LjAxSDg3OC4yM1YyMDAuMThIODU1LjEzQzgyNy4wODMgMjAwLjE4IDgxMy4wNiAxODYuNzA3IDgxMy4wNiAxNTkuNzZWOTEuODVINzgzLjkyVjU5Ljk2SDgxMy4wNlYyNS4zMUw4MzcuMjUgMTguNzJWNTkuOTZIODgwLjk3VjkxLjg1SDgzNy4yNUg4MzcuMjZaTTEwMjIuMDQgNTkuOTRWMjAwLjE3SDk5Ny44NFYxNzAuMkM5ODcuOTQgMTkxLjY1IDk2OS44IDIwMy40NyA5NDYuNyAyMDMuNDdDOTE1LjA4IDIwMy40NyA4OTMuNjMgMTgyLjAyIDg5My42MyAxNDkuM1Y1OS45NEg5MTguMVYxNDAuMjNDOTE4LjEgMTU4LjkzIDkzMy41IDE3MS4wMyA5NTYuODcgMTcxLjAzQzk4MC4yNCAxNzEuMDMgOTk3Ljg0IDE1OC42NiA5OTcuODQgMTM5LjY4VjU5Ljk0SDEwMjIuMDRaTTExODguMTEgMi4yMVYyMDAuMThIMTE2My45MlYxNjcuMTlDMTE1My40NyAxODkuMTkgMTEzMy40IDIwMy40OSAxMTA4LjEgMjAzLjQ5QzEwNjguNTEgMjAzLjQ5IDEwMzkuMDggMTcxLjg3IDEwMzkuMDggMTMwLjA3QzEwMzkuMDggODguMjcgMTA2OC41IDU2LjY3IDExMDguMSA1Ni42N0MxMTMzLjM5IDU2LjY3IDExNTMuNDcgNzAuOTcgMTE2My45MiA5Mi45N1YyLjIzSDExODguMTFWMi4yMVpNMTE2My45MiAxMzAuMDZDMTE2My45MiAxMDYuNjkgMTE0Mi40NyA4OS4wOSAxMTE0LjE1IDg5LjA5QzEwODUuODMgODkuMDkgMTA2NC4xMSAxMDYuNjkgMTA2NC4xMSAxMzAuMDZDMTA2NC4xMSAxNTMuNDMgMTA4NS41NiAxNzEuMDMgMTExNC4xNSAxNzEuMDNDMTE0Mi43NCAxNzEuMDMgMTE2My45MiAxNTMuNDMgMTE2My45MiAxMzAuMDZaTTEyMDQuNjEgMTguMTZDMTIwNC42MSA3Ljk3IDEyMTMuNDEgMCAxMjI1LjUxIDBDMTIzNy42MSAwIDEyNDYuMTMgNy45NyAxMjQ2LjEzIDE4LjE2QzEyNDYuMTMgMjguMzUgMTIzNy4zMyAzNi4wMyAxMjI1LjUxIDM2LjAzQzEyMTMuNjkgMzYuMDMgMTIwNC42MSAyOC4zMiAxMjA0LjYxIDE4LjE2Wk0xMjEzLjE0IDU5Ljk0SDEyMzcuNjFWMjAwLjE3SDEyMTMuMTRWNTkuOTRaTTEyNTMuODMgMTMwLjA2QzEyNTMuODMgODguMjcgMTI4NiA1Ni42NiAxMzI4LjkgNTYuNjZDMTM3MS44IDU2LjY2IDE0MDMuOTYgODguMjggMTQwMy45NiAxMzAuMDZDMTQwMy45NiAxNzEuODQgMTM3MS41MiAyMDMuNDcgMTMyOC45IDIwMy40N0MxMjg2LjI4IDIwMy40NyAxMjUzLjgzIDE3MS44NSAxMjUzLjgzIDEzMC4wNlpNMTM3OC42NyAxMzAuMDZDMTM3OC42NyAxMDYuNjkgMTM1Ny41IDg5LjA5IDEzMjguOSA4OS4wOUMxMzAwLjMgODkuMDkgMTI3OS4xMyAxMDYuNjkgMTI3OS4xMyAxMzAuMDZDMTI3OS4xMyAxNTMuNDMgMTMwMC4zIDE3MS4wMyAxMzI4LjkgMTcxLjAzQzEzNTcuNSAxNzEuMDMgMTM3OC42NyAxNTMuNDMgMTM3OC42NyAxMzAuMDZaIi8+PC9zdmc+" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://videos.pexels.com" />
+  <style>
+/* Think Studio v3: corporate consultancy site
+   Logo colours: #435DAA → #518EC6 → #6FBF4A. Brand blue is the dark navy across the whole page. */
+
+:root {
+  --ink: #0F1424;
+  --ink-2: #485065;
+  --ink-3: #737B8F;
+  --line: #E4E7EE;
+  --line-2: #CDD3DF;
+  --paper: #FFFFFF;
+  --mist: #F4F5F8;
+  --night: #0B1124;
+  --deep: #0A1A5C;
+  --blue: #0A1A5C;
+  --blue-dk: #050F3A;
+  --accent: #1D3BFF; /* bright blue, used for text only */
+  --tint: #EEF1FF;
+  --sky: #518EC6;
+  --green: #6FBF4A;
+  --radius: 4px;
+  --wrap: 1320px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --nav-h: 76px;
+  --sans: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body {
+  margin: 0; overflow-x: clip;
+  font-family: var(--sans); font-size: 17px; line-height: 1.6;
+  color: var(--ink); background: var(--paper);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+img, video { display: block; max-width: 100%; }
+figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, h4 { margin: 0; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+.arr { display: inline-block; font-style: normal; transition: transform .35s var(--ease); }
+section { position: relative; }
+
+/* ---------- Buttons: dark pill, logo-gradient stroke that travels round the edge ---------- */
+@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+@keyframes btn-spin { to { --ang: 360deg; } }
+.btn {
+  position: relative; isolation: isolate;
+  display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+  height: 56px; padding: 0 12px 0 28px; border-radius: 999px; border: 0;
+  background: var(--night); color: #fff;
+  font-size: 16px; font-weight: 600; cursor: pointer; white-space: nowrap;
+  transition: background-color .3s;
+}
+.btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; padding: 2px; border-radius: inherit;
+  background: conic-gradient(from var(--ang), rgba(255, 255, 255, .28) 0deg, rgba(255, 255, 255, .28) 190deg, #435DAA 235deg, #518EC6 285deg, #6FBF4A 335deg, rgba(255, 255, 255, .28) 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: btn-spin 4.5s linear infinite;
+}
+.btn:hover { background: #141C36; }
+.btn:hover::before { animation-duration: 2s; }
+.btn .arr {
+  width: 32px; height: 32px; border-radius: 50%; flex: none;
+  display: grid; place-items: center; font-size: 15px;
+  background: rgba(255, 255, 255, .14); transition: background-color .3s, color .3s, transform .35s var(--ease);
+}
+.btn:hover .arr { background: #fff; color: var(--night); transform: translateX(2px); }
+.btn--sm { height: 46px; padding: 0 8px 0 20px; gap: 10px; font-size: 15px; }
+.btn--sm .arr { width: 30px; height: 30px; font-size: 14px; }
+.btn--ghost { background: rgba(9, 12, 22, .45); }
+.btn--ghost:hover { background: rgba(9, 12, 22, .7); }
+
+.eyebrow { font-size: 13.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+
+/* ---------- Nav (always visible, transparent; text colour follows the section below it) ---------- */
+.nav {
+  position: fixed; inset: 0 0 auto; z-index: 50; height: var(--nav-h);
+  background: transparent;
+  transition: transform .5s var(--ease);
+}
+.nav.is-hidden { transform: translateY(-100%); }
+.nav__logo { position: relative; display: block; width: 150px; height: 22px; flex: none; }
+.nav__logo img { position: absolute; inset: 0; transition: opacity .45s var(--ease); }
+.nav .logo-w { opacity: 0; }
+.nav[data-theme="blue"] .logo-c, .nav[data-theme="dark"] .logo-c { opacity: 0; }
+.nav[data-theme="blue"] .logo-w, .nav[data-theme="dark"] .logo-w { opacity: 1; }
+.nav[data-theme="blue"] .nav__links, .nav[data-theme="dark"] .nav__links { color: rgba(255, 255, 255, .8); }
+.nav[data-theme="blue"] .nav__links a:hover, .nav[data-theme="blue"] .nav__links a.is-current,
+.nav[data-theme="dark"] .nav__links a:hover, .nav[data-theme="dark"] .nav__links a.is-current { color: #fff; }
+.nav[data-theme="blue"] .nav__links a::after, .nav[data-theme="dark"] .nav__links a::after { background: #fff; }
+.nav[data-theme="blue"] .nav__burger span, .nav[data-theme="dark"] .nav__burger span { background: #fff; }
+.nav.menu-open { background: #fff !important; }
+.nav.menu-open .logo-c { opacity: 1 !important; }
+.nav.menu-open .logo-w { opacity: 0 !important; }
+.nav.menu-open .nav__burger span { background: var(--ink) !important; }
+.nav__inner { height: 100%; display: flex; align-items: center; gap: 48px; }
+.nav__links { display: flex; gap: 36px; margin-left: auto; font-size: 15.5px; font-weight: 500; color: var(--ink-2); }
+.nav__links a { position: relative; padding: 6px 0; transition: color .2s; }
+.nav__links a:hover, .nav__links a.is-current { color: var(--ink); }
+.nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--blue); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
+.nav__links a:hover::after, .nav__links a.is-current::after { transform: scaleX(1); }
+.nav__burger { display: none; margin-left: auto; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; position: relative; }
+.nav__burger span { position: absolute; left: 11px; right: 11px; height: 1.5px; background: var(--ink); transition: transform .35s var(--ease), top .35s var(--ease); }
+.nav__burger span:first-child { top: 17px; }
+.nav__burger span:last-child { top: 26px; }
+.nav.menu-open .nav__burger span:first-child { top: 21px; transform: rotate(45deg); }
+.nav.menu-open .nav__burger span:last-child { top: 21px; transform: rotate(-45deg); }
+.nav__mobile { display: none; }
+
+/* ---------- 1. Hero: full-bleed video ---------- */
+.hero {
+  color: #fff; background: var(--night); overflow: hidden;
+  height: clamp(640px, 100svh, 960px);
+  display: flex; align-items: center;
+}
+.hero__media { position: absolute; inset: 0; }
+.hero__media video { width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; }
+.hero__media::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(9, 12, 22, .86) 0%, rgba(9, 12, 22, .68) 38%, rgba(9, 12, 22, .2) 72%, rgba(9, 12, 22, .08) 100%),
+    linear-gradient(0deg, rgba(9, 12, 22, .45) 0%, rgba(9, 12, 22, 0) 35%);
+}
+.hero__inner { position: relative; z-index: 1; }
+.hero__text { max-width: 900px; }
+.hero__title { font-size: clamp(30px, 5.2vw, 84px); letter-spacing: -0.045em; line-height: .98; font-weight: 600; }
+.hero__title .tl { display: block; white-space: nowrap; }
+.hero__title .wl { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.hero__title .wl > span { display: inline-block; }
+.hero__lead { margin: 28px 0 40px; font-size: clamp(17px, 1.35vw, 20px); color: rgba(255, 255, 255, .84); max-width: 540px; }
+.hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero__pause {
+  position: absolute; z-index: 2; right: max(var(--gutter), (100vw - var(--wrap)) / 2 + var(--gutter)); bottom: 32px;
+  width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, .4); border-radius: var(--radius);
+  background: rgba(9, 12, 22, .3); cursor: pointer; display: grid; place-items: center; transition: border-color .2s;
+}
+.hero__pause:hover { border-color: #fff; }
+.i-pause { width: 10px; height: 12px; border-left: 3px solid #fff; border-right: 3px solid #fff; }
+.hero__pause.is-paused .i-pause { width: 0; height: 0; border: 0; border-left: 10px solid #fff; border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
+
+/* ---------- Big headings (v2 style) ---------- */
+.bhead { display: grid; grid-template-columns: 8fr 3fr; gap: 24px 64px; align-items: end; margin-bottom: clamp(56px, 6vw, 96px); }
+.bhead .eyebrow { grid-column: 1 / -1; }
+.bhead__lead { font-size: clamp(16px, 1.2vw, 18.5px); color: var(--ink-2); max-width: 360px; justify-self: end; padding-bottom: .6em; }
+.big-title { font-size: clamp(44px, 5.3vw, 96px); font-weight: 600; line-height: .96; letter-spacing: -0.048em; }
+.big-title--sm { font-size: clamp(40px, 4.6vw, 76px); }
+.big-title em { font-style: italic; font-weight: 500; color: var(--accent); letter-spacing: -0.03em; padding-right: .04em; }
+.big-title .ln { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.big-title .ln > span { display: inline-block; }
+
+/* ---------- 2. Who we are ---------- */
+.about { padding: clamp(110px, 13vw, 190px) 0 clamp(96px, 11vw, 160px); }
+.about__text { margin-top: 28px; font-size: clamp(24px, 2.9vw, 48px); font-weight: 500; line-height: 1.12; letter-spacing: -0.035em; max-width: 1220px; }
+.about__text .w { color: #D3D7E0; }
+.about__grid { margin-top: clamp(80px, 9vw, 140px); display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 5vw, 96px); align-items: stretch; }
+.about__media { position: relative; overflow: hidden; border-radius: var(--radius); min-height: 460px; background: var(--mist); }
+.about__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.about__body { display: flex; flex-direction: column; justify-content: flex-end; }
+.about__h { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 20px; }
+.does { border-top: 1px solid var(--ink); }
+.does li {
+  position: relative; display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: baseline;
+  padding: 30px 0; border-bottom: 1px solid var(--line);
+}
+.does li::before { content: ""; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%; background: var(--blue); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
+.does li:hover::before { transform: scaleX(1); }
+.does b { font-size: clamp(26px, 2.5vw, 40px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; transition: color .3s; }
+.does li:hover b { color: var(--accent); }
+.does span { color: var(--ink-2); font-size: 16px; }
+
+/* ---------- 3. Technology expertise: six cards ---------- */
+.xp { padding: clamp(110px, 12vw, 170px) 0; border-top: 1px solid var(--line); }
+.xgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(56px, 6vw, 88px) clamp(24px, 3vw, 44px); }
+.xcard { display: flex; flex-direction: column; }
+.xcard__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius); background: var(--mist); }
+.xcard__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease); }
+.xcard:hover .xcard__media img { transform: scale(1.05); }
+.xcard h3 { margin-top: 30px; font-size: clamp(24px, 2vw, 31px); letter-spacing: -0.03em; }
+.xcard h3::after { content: ""; display: block; width: 40px; height: 2px; margin-top: 18px; background: var(--blue); transition: width .5s var(--ease); }
+.xcard:hover h3::after { width: 72px; }
+.xcard > p { margin-top: 18px; color: var(--ink-2); font-size: 16.5px; }
+.xcard > .xcard__tags { margin-top: auto; padding-top: 18px; font-size: 14px; line-height: 1.55; color: var(--ink-3); }
+
+/* ---------- 3b. AI SDLC assessment band ---------- */
+.assess { background: var(--deep); color: #fff; padding: clamp(100px, 11vw, 160px) 0; overflow: hidden; }
+.assess__inner { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(48px, 7vw, 120px); align-items: center; }
+.assess .eyebrow { color: #A9B6F5; }
+.assess__title { margin-top: 20px; font-size: clamp(42px, 5vw, 84px); line-height: .98; letter-spacing: -0.05em; }
+.assess__title em { font-style: italic; font-weight: 500; color: var(--green); letter-spacing: -0.03em; }
+.assess__lead { margin-top: 26px; font-size: clamp(17px, 1.3vw, 19px); color: #C2CAEE; max-width: 500px; }
+.assess__btn { margin-top: 40px; }
+
+/* Ring of six SDLC stages: segments light up in turn */
+.sdlc { --R: 190px; position: relative; width: calc(var(--R) * 2); aspect-ratio: 1; justify-self: center; }
+.sdlc__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.sdlc__svg circle { fill: none; }
+.sdlc__orbit { stroke: rgba(255, 255, 255, .18); stroke-width: .6; stroke-dasharray: 1.5 4; transform-origin: 100px 100px; }
+.sdlc__track { stroke: rgba(255, 255, 255, .12); stroke-width: 1; }
+.seg { stroke: var(--green); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 54 306; }
+.sdlc__c { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: clamp(22px, 2.2vw, 32px); font-weight: 600; line-height: 1.05; letter-spacing: -0.03em; }
+.sdlc__s {
+  position: absolute; left: 50%; top: 50%; font-size: 13px; font-weight: 500; color: #A9B6F5; white-space: nowrap;
+  transform: translate(-50%, -50%) rotate(var(--a)) translateY(calc(var(--R) * -1.1)) rotate(calc(var(--a) * -1));
+}
+
+/* ---------- 5. What you can expect (white) ---------- */
+.expect { background: var(--paper); color: var(--ink); padding: clamp(110px, 12vw, 170px) 0; overflow: hidden; border-top: 1px solid var(--line); }
+.promises { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+.promise {
+  position: relative; isolation: isolate; padding: clamp(36px, 4vw, 56px) clamp(24px, 3vw, 48px) clamp(40px, 4.5vw, 64px) 0;
+  border-bottom: 1px solid var(--line); min-height: 280px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+  transition: color .4s;
+}
+.promise:nth-child(even) { padding-left: clamp(24px, 3vw, 48px); border-left: 1px solid var(--line); }
+.promise::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--deep); transform: scaleY(0); transform-origin: bottom; transition: transform .6s var(--ease); }
+.promise:nth-child(odd)::before { left: calc(-1 * (var(--gutter) + max(0px, (100vw - var(--wrap)) / 2))); }
+.promise:nth-child(even)::before { right: calc(-1 * (var(--gutter) + max(0px, (100vw - var(--wrap)) / 2))); }
+.promise:hover { color: #fff; }
+.promise:hover::before { transform: scaleY(1); }
+.promise h3 { font-size: clamp(28px, 2.9vw, 46px); letter-spacing: -0.04em; line-height: 1.04; max-width: 520px; }
+.promise p { color: var(--ink-2); font-size: 17px; max-width: 420px; transition: color .4s; }
+.promise:hover p { color: #C9D0FF; }
+
+/* ---------- Footer: blue band, big question, e-mail row, giant wordmark ---------- */
+.footer {
+  background-color: var(--deep); color: #fff; overflow: hidden; position: relative;
+  background-image: linear-gradient(rgba(255, 255, 255, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .07) 1px, transparent 1px);
+  background-size: 96px 96px; background-position: center top;
+}
+.footer__top { display: grid; grid-template-columns: 8fr 3fr; gap: 24px 64px; align-items: end; padding-top: clamp(110px, 12vw, 180px); padding-bottom: clamp(56px, 6vw, 88px); }
+.footer__title em { color: #fff; }
+.footer__cta { justify-self: end; align-self: end; margin-bottom: .6em; }
+.footer__lead a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.footer__lead { font-size: clamp(16px, 1.2vw, 18.5px); color: #DDE2FF; max-width: 340px; justify-self: end; padding-bottom: .6em; }
+
+.footer__mail {
+  position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: clamp(28px, 3.2vw, 48px) 0; border-top: 1px solid rgba(255, 255, 255, .35); border-bottom: 1px solid rgba(255, 255, 255, .35);
+  transition: color .5s var(--ease), padding .6s var(--ease);
+}
+.footer__mail::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0;
+  left: calc(-1 * (var(--gutter) + max(0px, (100vw - var(--wrap)) / 2))); right: calc(-1 * (var(--gutter) + max(0px, (100vw - var(--wrap)) / 2)));
+  background: #fff; transform: scaleY(0); transform-origin: bottom; transition: transform .6s var(--ease);
+}
+.footer__mail:hover, .footer__mail:focus-visible { color: var(--accent); }
+.footer__mail:hover::before, .footer__mail:focus-visible::before { transform: scaleY(1); }
+.footer__mail-t { font-size: clamp(28px, 5.6vw, 92px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
+.footer__circle {
+  flex: none; width: clamp(56px, 6.5vw, 104px); aspect-ratio: 1; border-radius: 50%;
+  display: grid; place-items: center; background: #fff; color: var(--accent);
+  font-size: clamp(22px, 2.4vw, 38px); transition: background-color .5s var(--ease), color .5s var(--ease);
+}
+.footer__circle i { font-style: normal; transition: transform .6s var(--ease); }
+.footer__mail:hover .footer__circle { background: var(--blue); color: #fff; }
+.footer__mail:hover .footer__circle i { transform: rotate(-45deg); }
+
+.footer__mark { padding: clamp(72px, 9vw, 140px) clamp(12px, 1.6vw, 24px) 0; }
+.footer__logo { width: 100%; height: auto; }
+.footer__bottom {
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  margin-top: clamp(28px, 3vw, 44px); padding-top: 22px; padding-bottom: 28px;
+  position: relative; font-size: 14px; color: #C9D0FF;
+}
+.footer__bottom::before { content: ""; position: absolute; top: 0; left: var(--gutter); right: var(--gutter); height: 1px; background: rgba(255, 255, 255, .25); }
+.footer__legal { display: flex; gap: 28px; margin-left: auto; }
+.footer__legal a:hover, .footer__up:hover { color: #fff; }
+.footer__up { display: inline-flex; align-items: center; gap: 10px; }
+.footer__upc { width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .5); display: grid; place-items: center; transition: background-color .3s, color .3s, transform .4s var(--ease); }
+.footer__up:hover .footer__upc { background: #fff; color: var(--accent); transform: translateY(-3px); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .about__grid { grid-template-columns: 1fr; }
+  .about__media { min-height: 0; aspect-ratio: 16 / 9; }
+}
+
+@media (max-width: 1000px) {
+  .xgrid { grid-template-columns: 1fr 1fr; }
+  .assess__inner { grid-template-columns: 1fr; }
+  .sdlc { --R: min(130px, 34vw); justify-self: center; margin: 32px 0; }
+}
+
+@media (max-width: 860px) {
+  .nav__links, .nav__cta { display: none; }
+  .nav__burger { display: block; }
+  .nav__mobile {
+    display: grid; position: fixed; top: var(--nav-h); left: 0; right: 0; height: calc(100svh - var(--nav-h));
+    background: #fff; padding: 16px var(--gutter); align-content: start;
+    clip-path: inset(0 0 100% 0); visibility: hidden; transition: clip-path .5s var(--ease), visibility 0s .5s;
+  }
+  .nav.menu-open .nav__mobile { clip-path: inset(0); visibility: visible; transition: clip-path .5s var(--ease); }
+  .nav__mobile a { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .nav__mobile a:last-child { color: var(--accent); }
+
+  .hero { height: auto; min-height: 92svh; align-items: flex-end; padding: 140px 0 96px; }
+  .hero__title { font-size: 8.4vw; }
+  .hero__media::after { background: linear-gradient(0deg, rgba(9, 12, 22, .92) 0%, rgba(9, 12, 22, .7) 50%, rgba(9, 12, 22, .3) 100%); }
+  .hero__pause { bottom: 24px; }
+
+  .bhead { grid-template-columns: 1fr; }
+  .bhead__lead { justify-self: start; padding-bottom: 0; }
+  .does li { grid-template-columns: 1fr; gap: 8px; padding: 24px 0; }
+  .xgrid { grid-template-columns: 1fr; gap: 56px; }
+  .promises { grid-template-columns: 1fr; }
+  .promise, .promise:nth-child(even) { padding: 32px 0 36px; border-left: 0; min-height: 0; gap: 16px; }
+  .promise::before, .promise:nth-child(odd)::before, .promise:nth-child(even)::before { left: calc(var(--gutter) * -1); right: calc(var(--gutter) * -1); }
+  .footer__top { grid-template-columns: 1fr; }
+  .footer__lead { justify-self: start; padding-bottom: 0; }
+  .footer__cta { justify-self: start; margin-bottom: 0; }
+  .footer__mail { gap: 14px; }
+  .footer__mail-t { font-size: clamp(17px, 5vw, 34px); letter-spacing: -0.03em; }
+  .footer__circle { width: 48px; font-size: 20px; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .footer__legal { margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .about__text .w { color: var(--ink); }
+  .btn::before { animation: none; }
+}
+
+</style>
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Think Studio home">
+        <img class="logo-c" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAzLjk2IDIwMy40OSIgd2lkdGg9IjE0MDMuOTYiIGhlaWdodD0iMjAzLjQ5Ij48dGl0bGU+dGhpbmsgc3R1ZGlvPC90aXRsZT48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIxNTQ0LjI3IiB5MT0iMCIgeDI9Ii0yMjYuNjUiIHkyPSIwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzZGQkY0QSIvPjxzdG9wIG9mZnNldD0iMC40IiBzdG9wLWNvbG9yPSIjNTE4RUM2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDM1REFBIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNnKSIgZD0iTTUzLjM0IDkxLjg1VjE1Mi42MUM1My4zNCAxNjMuMDcgNjAuMjEgMTY4LjAxIDczLjY5IDE2OC4wMUg5NC4zMVYyMDAuMThINzEuMjFDNDMuMTYzMyAyMDAuMTggMjkuMTQgMTg2LjcwNyAyOS4xNCAxNTkuNzZWOTEuODVIMFY1OS45NkgyOS4xNFYyNS4zMUw1My4zNCAxOC43MlY1OS45Nkg5Ny4wNlY5MS44NUg1My4zNFpNMjQ1LjU0IDExMS45MlYyMDAuMThIMjIxLjM0VjEyMi4wOUMyMjEuMzQgMTAyLjAxIDIwNC44NCA4OS4xIDE3OS44MiA4OS4xQzE1NC44IDg5LjEgMTM2LjM4IDEwMi4zIDEzNi4zOCAxMjIuNjNWMjAwLjE4SDExMS45MVYyLjIxSDEzNi4zOFY5MS4zQzE0Ni44MyA2OS4wMyAxNjUuNTIgNTYuNjYgMTkwIDU2LjY2QzIyMy4yNyA1Ni42NiAyNDUuNTQgNzguNjYgMjQ1LjU0IDExMS45M1YxMTEuOTJaTTI1OS41NiAxOC4xNkMyNTkuNTYgNy45NyAyNjguMzYgMCAyODAuNDYgMEMyOTIuNTYgMCAzMDEuMDggNy45NyAzMDEuMDggMTguMTZDMzAxLjA4IDI4LjM1IDI5Mi4yOCAzNi4wMyAyODAuNDYgMzYuMDNDMjY4LjY0IDM2LjAzIDI1OS41NiAyOC4zMiAyNTkuNTYgMTguMTZaTTI2OC4wOCA1OS45NEgyOTIuNTVWMjAwLjE3SDI2OC4wOFY1OS45NFpNNDUwLjkzIDExMS45MlYyMDAuMThINDI2LjczVjEyMi4wOUM0MjYuNzMgMTAyLjAxIDQxMC4yMyA4OS4xIDM4NS4yMSA4OS4xQzM2MC4xOSA4OS4xIDM0MS43NyAxMDIuMyAzNDEuNzcgMTIyLjYzVjIwMC4xOEgzMTcuM1Y1OS45NEgzNDEuNzdWOTAuNDdDMzUyLjIyIDY4Ljc0IDM3MC45MSA1Ni42NSAzOTUuMzkgNTYuNjVDNDI4LjY2IDU2LjY1IDQ1MC45MyA3OC42NSA0NTAuOTMgMTExLjkyWk01MjEuMDUgMTQyLjE2TDQ5Ny45NSAxNTkuMlYyMDAuMTdINDczLjQ4VjIuMjFINDk3Ljk1VjExNi41OUg1MDRMNTYyLjI5IDU5Ljk0SDYwNC4zNkw1NDAuMjkgMTI1LjExTDYwNi4yOCAyMDAuMTdINTc0LjM5TDUyMS4wNSAxNDIuMTZaTTY1Ni44OCAxNTQuODFINjgxLjA4QzY4MS4wOCAxNjUuMjYgNjk3LjMgMTcyLjk2IDcyMC4xMiAxNzIuOTZDNzQyLjk0IDE3Mi45NiA3NTguNjEgMTY2LjkxIDc1OC42MSAxNTguMzhDNzU4LjYxIDE0OS4zMSA3NDEuODQgMTQ1LjQ2IDcxMy43OSAxNDEuODhDNjgyLjk5IDEzOC4wNCA2NTkuMzUgMTI1LjExIDY1OS4zNSA5OS41NEM2NTkuMzUgNzIuMDQgNjg2LjU3IDU2LjY1IDcxOS41NyA1Ni42NUM3NTUuMDQgNTYuNjUgNzgwLjYxIDc2LjcxIDc4MC42MSAxMDMuMzhINzU2LjE0Qzc1Ni4xNCA5NC4wNCA3NDEuMDIgODcuMTcgNzE5LjU3IDg3LjE3QzY5OC4xMiA4Ny4xNyA2ODMuODIgOTIuNjcgNjgzLjgyIDEwMC42NUM2ODMuODIgMTA4LjYzIDY5OS40OSAxMTMuMDIgNzI3LjgxIDExNi44NkM3NTcuNzggMTIwLjcyIDc4My4wOCAxMzIuNTQgNzgzLjA4IDE1OC45M0M3ODMuMDggMTg3LjI1IDc1NS4zMSAyMDMuNDcgNzE5Ljg0IDIwMy40N0M2ODQuMzcgMjAzLjQ3IDY1Ni44OCAxODIuMyA2NTYuODggMTU0LjhWMTU0LjgxWk04MzcuMjYgOTEuODVWMTUyLjYxQzgzNy4yNiAxNjMuMDcgODQ0LjEzIDE2OC4wMSA4NTcuNjEgMTY4LjAxSDg3OC4yM1YyMDAuMThIODU1LjEzQzgyNy4wODMgMjAwLjE4IDgxMy4wNiAxODYuNzA3IDgxMy4wNiAxNTkuNzZWOTEuODVINzgzLjkyVjU5Ljk2SDgxMy4wNlYyNS4zMUw4MzcuMjUgMTguNzJWNTkuOTZIODgwLjk3VjkxLjg1SDgzNy4yNUg4MzcuMjZaTTEwMjIuMDQgNTkuOTRWMjAwLjE3SDk5Ny44NFYxNzAuMkM5ODcuOTQgMTkxLjY1IDk2OS44IDIwMy40NyA5NDYuNyAyMDMuNDdDOTE1LjA4IDIwMy40NyA4OTMuNjMgMTgyLjAyIDg5My42MyAxNDkuM1Y1OS45NEg5MTguMVYxNDAuMjNDOTE4LjEgMTU4LjkzIDkzMy41IDE3MS4wMyA5NTYuODcgMTcxLjAzQzk4MC4yNCAxNzEuMDMgOTk3Ljg0IDE1OC42NiA5OTcuODQgMTM5LjY4VjU5Ljk0SDEwMjIuMDRaTTExODguMTEgMi4yMVYyMDAuMThIMTE2My45MlYxNjcuMTlDMTE1My40NyAxODkuMTkgMTEzMy40IDIwMy40OSAxMTA4LjEgMjAzLjQ5QzEwNjguNTEgMjAzLjQ5IDEwMzkuMDggMTcxLjg3IDEwMzkuMDggMTMwLjA3QzEwMzkuMDggODguMjcgMTA2OC41IDU2LjY3IDExMDguMSA1Ni42N0MxMTMzLjM5IDU2LjY3IDExNTMuNDcgNzAuOTcgMTE2My45MiA5Mi45N1YyLjIzSDExODguMTFWMi4yMVpNMTE2My45MiAxMzAuMDZDMTE2My45MiAxMDYuNjkgMTE0Mi40NyA4OS4wOSAxMTE0LjE1IDg5LjA5QzEwODUuODMgODkuMDkgMTA2NC4xMSAxMDYuNjkgMTA2NC4xMSAxMzAuMDZDMTA2NC4xMSAxNTMuNDMgMTA4NS41NiAxNzEuMDMgMTExNC4xNSAxNzEuMDNDMTE0Mi43NCAxNzEuMDMgMTE2My45MiAxNTMuNDMgMTE2My45MiAxMzAuMDZaTTEyMDQuNjEgMTguMTZDMTIwNC42MSA3Ljk3IDEyMTMuNDEgMCAxMjI1LjUxIDBDMTIzNy42MSAwIDEyNDYuMTMgNy45NyAxMjQ2LjEzIDE4LjE2QzEyNDYuMTMgMjguMzUgMTIzNy4zMyAzNi4wMyAxMjI1LjUxIDM2LjAzQzEyMTMuNjkgMzYuMDMgMTIwNC42MSAyOC4zMiAxMjA0LjYxIDE4LjE2Wk0xMjEzLjE0IDU5Ljk0SDEyMzcuNjFWMjAwLjE3SDEyMTMuMTRWNTkuOTRaTTEyNTMuODMgMTMwLjA2QzEyNTMuODMgODguMjcgMTI4NiA1Ni42NiAxMzI4LjkgNTYuNjZDMTM3MS44IDU2LjY2IDE0MDMuOTYgODguMjggMTQwMy45NiAxMzAuMDZDMTQwMy45NiAxNzEuODQgMTM3MS41MiAyMDMuNDcgMTMyOC45IDIwMy40N0MxMjg2LjI4IDIwMy40NyAxMjUzLjgzIDE3MS44NSAxMjUzLjgzIDEzMC4wNlpNMTM3OC42NyAxMzAuMDZDMTM3OC42NyAxMDYuNjkgMTM1Ny41IDg5LjA5IDEzMjguOSA4OS4wOUMxMzAwLjMgODkuMDkgMTI3OS4xMyAxMDYuNjkgMTI3OS4xMyAxMzAuMDZDMTI3OS4xMyAxNTMuNDMgMTMwMC4zIDE3MS4wMyAxMzI4LjkgMTcxLjAzQzEzNTcuNSAxNzEuMDMgMTM3OC42NyAxNTMuNDMgMTM3OC42NyAxMzAuMDZaIi8+PC9zdmc+" alt="Think Studio" width="150" height="22" />
+        <img class="logo-w" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAzLjk2IDIwMy40OSIgd2lkdGg9IjE0MDMuOTYiIGhlaWdodD0iMjAzLjQ5Ij48dGl0bGU+dGhpbmsgc3R1ZGlvPC90aXRsZT48cGF0aCBmaWxsPSIjRUVGMUY3IiBkPSJNNTMuMzQgOTEuODVWMTUyLjYxQzUzLjM0IDE2My4wNyA2MC4yMSAxNjguMDEgNzMuNjkgMTY4LjAxSDk0LjMxVjIwMC4xOEg3MS4yMUM0My4xNjMzIDIwMC4xOCAyOS4xNCAxODYuNzA3IDI5LjE0IDE1OS43NlY5MS44NUgwVjU5Ljk2SDI5LjE0VjI1LjMxTDUzLjM0IDE4LjcyVjU5Ljk2SDk3LjA2VjkxLjg1SDUzLjM0Wk0yNDUuNTQgMTExLjkyVjIwMC4xOEgyMjEuMzRWMTIyLjA5QzIyMS4zNCAxMDIuMDEgMjA0Ljg0IDg5LjEgMTc5LjgyIDg5LjFDMTU0LjggODkuMSAxMzYuMzggMTAyLjMgMTM2LjM4IDEyMi42M1YyMDAuMThIMTExLjkxVjIuMjFIMTM2LjM4VjkxLjNDMTQ2LjgzIDY5LjAzIDE2NS41MiA1Ni42NiAxOTAgNTYuNjZDMjIzLjI3IDU2LjY2IDI0NS41NCA3OC42NiAyNDUuNTQgMTExLjkzVjExMS45MlpNMjU5LjU2IDE4LjE2QzI1OS41NiA3Ljk3IDI2OC4zNiAwIDI4MC40NiAwQzI5Mi41NiAwIDMwMS4wOCA3Ljk3IDMwMS4wOCAxOC4xNkMzMDEuMDggMjguMzUgMjkyLjI4IDM2LjAzIDI4MC40NiAzNi4wM0MyNjguNjQgMzYuMDMgMjU5LjU2IDI4LjMyIDI1OS41NiAxOC4xNlpNMjY4LjA4IDU5Ljk0SDI5Mi41NVYyMDAuMTdIMjY4LjA4VjU5Ljk0Wk00NTAuOTMgMTExLjkyVjIwMC4xOEg0MjYuNzNWMTIyLjA5QzQyNi43MyAxMDIuMDEgNDEwLjIzIDg5LjEgMzg1LjIxIDg5LjFDMzYwLjE5IDg5LjEgMzQxLjc3IDEwMi4zIDM0MS43NyAxMjIuNjNWMjAwLjE4SDMxNy4zVjU5Ljk0SDM0MS43N1Y5MC40N0MzNTIuMjIgNjguNzQgMzcwLjkxIDU2LjY1IDM5NS4zOSA1Ni42NUM0MjguNjYgNTYuNjUgNDUwLjkzIDc4LjY1IDQ1MC45MyAxMTEuOTJaTTUyMS4wNSAxNDIuMTZMNDk3Ljk1IDE1OS4yVjIwMC4xN0g0NzMuNDhWMi4yMUg0OTcuOTVWMTE2LjU5SDUwNEw1NjIuMjkgNTkuOTRINjA0LjM2TDU0MC4yOSAxMjUuMTFMNjA2LjI4IDIwMC4xN0g1NzQuMzlMNTIxLjA1IDE0Mi4xNlpNNjU2Ljg4IDE1NC44MUg2ODEuMDhDNjgxLjA4IDE2NS4yNiA2OTcuMyAxNzIuOTYgNzIwLjEyIDE3Mi45NkM3NDIuOTQgMTcyLjk2IDc1OC42MSAxNjYuOTEgNzU4LjYxIDE1OC4zOEM3NTguNjEgMTQ5LjMxIDc0MS44NCAxNDUuNDYgNzEzLjc5IDE0MS44OEM2ODIuOTkgMTM4LjA0IDY1OS4zNSAxMjUuMTEgNjU5LjM1IDk5LjU0QzY1OS4zNSA3Mi4wNCA2ODYuNTcgNTYuNjUgNzE5LjU3IDU2LjY1Qzc1NS4wNCA1Ni42NSA3ODAuNjEgNzYuNzEgNzgwLjYxIDEwMy4zOEg3NTYuMTRDNzU2LjE0IDk0LjA0IDc0MS4wMiA4Ny4xNyA3MTkuNTcgODcuMTdDNjk4LjEyIDg3LjE3IDY4My44MiA5Mi42NyA2ODMuODIgMTAwLjY1QzY4My44MiAxMDguNjMgNjk5LjQ5IDExMy4wMiA3MjcuODEgMTE2Ljg2Qzc1Ny43OCAxMjAuNzIgNzgzLjA4IDEzMi41NCA3ODMuMDggMTU4LjkzQzc4My4wOCAxODcuMjUgNzU1LjMxIDIwMy40NyA3MTkuODQgMjAzLjQ3QzY4NC4zNyAyMDMuNDcgNjU2Ljg4IDE4Mi4zIDY1Ni44OCAxNTQuOFYxNTQuODFaTTgzNy4yNiA5MS44NVYxNTIuNjFDODM3LjI2IDE2My4wNyA4NDQuMTMgMTY4LjAxIDg1Ny42MSAxNjguMDFIODc4LjIzVjIwMC4xOEg4NTUuMTNDODI3LjA4MyAyMDAuMTggODEzLjA2IDE4Ni43MDcgODEzLjA2IDE1OS43NlY5MS44NUg3ODMuOTJWNTkuOTZIODEzLjA2VjI1LjMxTDgzNy4yNSAxOC43MlY1OS45Nkg4ODAuOTdWOTEuODVIODM3LjI1SDgzNy4yNlpNMTAyMi4wNCA1OS45NFYyMDAuMTdIOTk3Ljg0VjE3MC4yQzk4Ny45NCAxOTEuNjUgOTY5LjggMjAzLjQ3IDk0Ni43IDIwMy40N0M5MTUuMDggMjAzLjQ3IDg5My42MyAxODIuMDIgODkzLjYzIDE0OS4zVjU5Ljk0SDkxOC4xVjE0MC4yM0M5MTguMSAxNTguOTMgOTMzLjUgMTcxLjAzIDk1Ni44NyAxNzEuMDNDOTgwLjI0IDE3MS4wMyA5OTcuODQgMTU4LjY2IDk5Ny44NCAxMzkuNjhWNTkuOTRIMTAyMi4wNFpNMTE4OC4xMSAyLjIxVjIwMC4xOEgxMTYzLjkyVjE2Ny4xOUMxMTUzLjQ3IDE4OS4xOSAxMTMzLjQgMjAzLjQ5IDExMDguMSAyMDMuNDlDMTA2OC41MSAyMDMuNDkgMTAzOS4wOCAxNzEuODcgMTAzOS4wOCAxMzAuMDdDMTAzOS4wOCA4OC4yNyAxMDY4LjUgNTYuNjcgMTEwOC4xIDU2LjY3QzExMzMuMzkgNTYuNjcgMTE1My40NyA3MC45NyAxMTYzLjkyIDkyLjk3VjIuMjNIMTE4OC4xMVYyLjIxWk0xMTYzLjkyIDEzMC4wNkMxMTYzLjkyIDEwNi42OSAxMTQyLjQ3IDg5LjA5IDExMTQuMTUgODkuMDlDMTA4NS44MyA4OS4wOSAxMDY0LjExIDEwNi42OSAxMDY0LjExIDEzMC4wNkMxMDY0LjExIDE1My40MyAxMDg1LjU2IDE3MS4wMyAxMTE0LjE1IDE3MS4wM0MxMTQyLjc0IDE3MS4wMyAxMTYzLjkyIDE1My40MyAxMTYzLjkyIDEzMC4wNlpNMTIwNC42MSAxOC4xNkMxMjA0LjYxIDcuOTcgMTIxMy40MSAwIDEyMjUuNTEgMEMxMjM3LjYxIDAgMTI0Ni4xMyA3Ljk3IDEyNDYuMTMgMTguMTZDMTI0Ni4xMyAyOC4zNSAxMjM3LjMzIDM2LjAzIDEyMjUuNTEgMzYuMDNDMTIxMy42OSAzNi4wMyAxMjA0LjYxIDI4LjMyIDEyMDQuNjEgMTguMTZaTTEyMTMuMTQgNTkuOTRIMTIzNy42MVYyMDAuMTdIMTIxMy4xNFY1OS45NFpNMTI1My44MyAxMzAuMDZDMTI1My44MyA4OC4yNyAxMjg2IDU2LjY2IDEzMjguOSA1Ni42NkMxMzcxLjggNTYuNjYgMTQwMy45NiA4OC4yOCAxNDAzLjk2IDEzMC4wNkMxNDAzLjk2IDE3MS44NCAxMzcxLjUyIDIwMy40NyAxMzI4LjkgMjAzLjQ3QzEyODYuMjggMjAzLjQ3IDEyNTMuODMgMTcxLjg1IDEyNTMuODMgMTMwLjA2Wk0xMzc4LjY3IDEzMC4wNkMxMzc4LjY3IDEwNi42OSAxMzU3LjUgODkuMDkgMTMyOC45IDg5LjA5QzEzMDAuMyA4OS4wOSAxMjc5LjEzIDEwNi42OSAxMjc5LjEzIDEzMC4wNkMxMjc5LjEzIDE1My40MyAxMzAwLjMgMTcxLjAzIDEzMjguOSAxNzEuMDNDMTM1Ny41IDE3MS4wMyAxMzc4LjY3IDE1My40MyAxMzc4LjY3IDEzMC4wNloiLz48L3N2Zz4=" alt="" width="150" height="22" />
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#about">Who we are</a>
+        <a href="#expertise">Expertise</a>
+      </nav>
+      <a href="https://www.truminds.com/en/contactUs" target="_blank" rel="noopener" class="btn btn--sm nav__cta">Talk to us <span class="arr" aria-hidden="true">→</span></a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu">
+      <a href="#about">Who we are</a>
+      <a href="#expertise">Expertise</a>
+      <a href="https://www.truminds.com/en/contactUs" target="_blank" rel="noopener">Talk to us</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= 1. HERO: full-bleed video ================= -->
+    <section class="hero" id="hero" data-nav="dark">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Video: Pexels #3252780 (free licence). Swap for the firm's own footage when available. -->
+        <video id="hero-video" autoplay muted loop playsinline preload="auto"
+          poster="https://images.unsplash.com/photo-1622675363311-3e1904dc1885?auto=format&fit=crop&w=2000&q=70">
+          <source src="https://videos.pexels.com/video-files/3252780/3252780-hd_1920_1080_25fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title" id="hero-title">Consultation for your<br /> next technology<br /> decision.</h1>
+          <p class="hero__lead">Senior consultants who help you decide, then plan, build and run it with you.</p>
+          <div class="hero__ctas">
+            <a href="#expertise" class="btn btn--ghost">Our expertise <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+      <button class="hero__pause" id="hero-pause" aria-label="Pause background video"><span class="i-pause"></span></button>
+    </section>
+
+    <!-- ================= 2. WHO WE ARE ================= -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <p class="eyebrow">Who we are</p>
+        <p class="about__text" id="about-text">We bring together strategic thinking, deep technology expertise and hands-on engineering to turn business ambitions into real-world outcomes. From shaping technology strategy and architecting intelligent products to engineering, validating and scaling solutions, our advice is grounded in experience, our innovation in execution, and our success in the value we create.</p>
+
+        <div class="about__grid">
+          <figure class="about__media">
+            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1400&q=75" alt="Consultants talking with a client around a meeting table" loading="lazy" />
+          </figure>
+          <div class="about__body">
+            <h2 class="about__h">What we do</h2>
+            <ul class="does">
+              <li><b>Advise</b><span>Strategy, architecture and modernization plans you can cost and act on.</span></li>
+              <li><b>Design &amp; build</b><span>Designers and engineers shipping products in short, steady cycles.</span></li>
+              <li><b>Assure</b><span>Automation, performance, security and device testing on every release.</span></li>
+              <li><b>Run &amp; sustain</b><span>Monitoring, support and upgrades that keep systems healthy.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. TECHNOLOGY EXPERTISE (6 cards) ================= -->
+    <section class="xp" id="expertise">
+      <div class="wrap">
+        <header class="bhead">
+          <p class="eyebrow">Technology expertise</p>
+          <h2 class="big-title"><span class="ln"><span>How Think Studio</span></span><span class="ln"><span><em>delivers</em> value.</span></span></h2>
+          <p class="bhead__lead">Six practices, one team. The people who advise you are the people who build and run it.</p>
+        </header>
+        <div class="xgrid">
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1528953030358-b0c7de371f1f?auto=format&fit=crop&w=1200&q=75" alt="Technician working with a device on a factory floor" loading="lazy" /></div>
+            <h3>Digital Transformation</h3>
+            <p>Connect factories, sites and assets so people can see what is happening and act on it.</p>
+            <p class="xcard__tags">Digital twins · IoT · Industrial &amp; enterprise apps · Asset tracking</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1581091226507-ca552def2daf?auto=format&fit=crop&w=1200&q=75" alt="Engineer reviewing model results on a laptop in a lab" loading="lazy" /></div>
+            <h3>Artificial Intelligence</h3>
+            <p>AI that does real work: agents that handle tasks, assistants grounded in your data and cameras that understand what they see.</p>
+            <p class="xcard__tags">Agentic AI · Edge AI · Computer vision · LLM solutions</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=75" alt="Person signing in on a phone while working on a laptop" loading="lazy" /></div>
+            <h3>Cyber Security &amp; Data Privacy</h3>
+            <p>Security and privacy designed in from the start, then tested on every release.</p>
+            <p class="xcard__tags">Threat modelling · Vulnerability testing · Identity &amp; access · Data privacy</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=75" alt="Network engineer patching cables in a telecom rack" loading="lazy" /></div>
+            <h3>Telecom &amp; Networking</h3>
+            <p>Networks and wireless products that stay up, from the 5G core to the device in your hand.</p>
+            <p class="xcard__tags">5G Core &amp; O-RAN · IP networking · Routing &amp; switching · Wi-Fi · Bluetooth</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=75" alt="Engineer working on a circuit board inside a device" loading="lazy" /></div>
+            <h3>Embedded Engineering</h3>
+            <p>From first silicon and board bring-up to production releases and updates for devices already in the field.</p>
+            <p class="xcard__tags">Board bring-up · Linux, Yocto &amp; Android BSP · Drivers &amp; firmware · OTA updates</p>
+          </article>
+          <article class="xcard">
+            <div class="xcard__media"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&q=75" alt="Engineer with a laptop walking past server racks in a data centre" loading="lazy" /></div>
+            <h3>Cloud &amp; Site Reliability</h3>
+            <p>Cloud platforms on AWS and Azure that scale, stay up and cost what you planned.</p>
+            <p class="xcard__tags">Cloud system design · Migration · DevOps &amp; SRE · Monitoring</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3b. AI SDLC ASSESSMENT ================= -->
+    <section class="assess" id="assess" data-nav="dark">
+      <div class="wrap assess__inner">
+        <div class="sdlc" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="sdlc__svg">
+            <circle class="sdlc__orbit" cx="100" cy="100" r="96" />
+            <circle class="sdlc__track" cx="100" cy="100" r="78" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(-87 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(-27 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(33 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(93 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(153 100 100)" />
+              <circle class="seg" cx="100" cy="100" r="78" pathLength="360" transform="rotate(213 100 100)" />
+          </svg>
+            <span class="sdlc__s" style="--a:30deg">Plan</span>
+            <span class="sdlc__s" style="--a:90deg">Design</span>
+            <span class="sdlc__s" style="--a:150deg">Code</span>
+            <span class="sdlc__s" style="--a:210deg">Test</span>
+            <span class="sdlc__s" style="--a:270deg">Release</span>
+            <span class="sdlc__s" style="--a:330deg">Operate</span>
+          <span class="sdlc__c">AI<br />SDLC</span>
+        </div>
+        <div class="assess__text">
+          <p class="eyebrow">AI SDLC assessment</p>
+          <h2 class="assess__title">How mature is<br /> your <em>AI SDLC?</em></h2>
+          <p class="assess__lead">We review how your teams use AI to plan, build, test and release software, then show you what to improve first. It starts with a conversation.</p>
+          <a href="https://www.truminds.com/en/contactUs" target="_blank" rel="noopener" class="btn assess__btn">Talk to us <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. WHAT YOU CAN EXPECT ================= -->
+    <section class="expect" id="expect">
+      <div class="wrap">
+        <header class="bhead">
+          <p class="eyebrow">Working with us</p>
+          <h2 class="big-title"><span class="ln"><span>What you can</span></span><span class="ln"><span><em>expect.</em></span></span></h2>
+        </header>
+        <!-- PLACEHOLDER: review with management -->
+        <div class="promises">
+          <article class="promise">
+            <h3>A senior specialist, not a salesperson.</h3>
+            <p>You speak to someone who has done this work in production, in your area.</p>
+          </article>
+          <article class="promise">
+            <h3>Independent advice.</h3>
+            <p>We recommend what fits. If one of our platforms is right, we say so and explain the alternatives.</p>
+          </article>
+          <article class="promise">
+            <h3>Private from the first call.</h3>
+            <p>We are happy to sign an NDA before we talk.</p>
+          </article>
+          <article class="promise">
+            <h3>The same team, start to finish.</h3>
+            <p>The consultant who plans the work stays with you while it is built, launched and run.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" data-nav="dark">
+    <div class="wrap footer__top">
+      <h2 class="big-title footer__title"><span class="ln"><span>Planning your next</span></span><span class="ln"><span>technology <em>step?</em></span></span></h2>
+      <a href="https://www.truminds.com/en/contactUs" target="_blank" rel="noopener" class="btn footer__cta">Talk to Truminds <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+
+
+    <div class="footer__mark" aria-hidden="true">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAzLjk2IDIwMy40OSIgd2lkdGg9IjE0MDMuOTYiIGhlaWdodD0iMjAzLjQ5Ij48dGl0bGU+dGhpbmsgc3R1ZGlvPC90aXRsZT48cGF0aCBmaWxsPSIjRUVGMUY3IiBkPSJNNTMuMzQgOTEuODVWMTUyLjYxQzUzLjM0IDE2My4wNyA2MC4yMSAxNjguMDEgNzMuNjkgMTY4LjAxSDk0LjMxVjIwMC4xOEg3MS4yMUM0My4xNjMzIDIwMC4xOCAyOS4xNCAxODYuNzA3IDI5LjE0IDE1OS43NlY5MS44NUgwVjU5Ljk2SDI5LjE0VjI1LjMxTDUzLjM0IDE4LjcyVjU5Ljk2SDk3LjA2VjkxLjg1SDUzLjM0Wk0yNDUuNTQgMTExLjkyVjIwMC4xOEgyMjEuMzRWMTIyLjA5QzIyMS4zNCAxMDIuMDEgMjA0Ljg0IDg5LjEgMTc5LjgyIDg5LjFDMTU0LjggODkuMSAxMzYuMzggMTAyLjMgMTM2LjM4IDEyMi42M1YyMDAuMThIMTExLjkxVjIuMjFIMTM2LjM4VjkxLjNDMTQ2LjgzIDY5LjAzIDE2NS41MiA1Ni42NiAxOTAgNTYuNjZDMjIzLjI3IDU2LjY2IDI0NS41NCA3OC42NiAyNDUuNTQgMTExLjkzVjExMS45MlpNMjU5LjU2IDE4LjE2QzI1OS41NiA3Ljk3IDI2OC4zNiAwIDI4MC40NiAwQzI5Mi41NiAwIDMwMS4wOCA3Ljk3IDMwMS4wOCAxOC4xNkMzMDEuMDggMjguMzUgMjkyLjI4IDM2LjAzIDI4MC40NiAzNi4wM0MyNjguNjQgMzYuMDMgMjU5LjU2IDI4LjMyIDI1OS41NiAxOC4xNlpNMjY4LjA4IDU5Ljk0SDI5Mi41NVYyMDAuMTdIMjY4LjA4VjU5Ljk0Wk00NTAuOTMgMTExLjkyVjIwMC4xOEg0MjYuNzNWMTIyLjA5QzQyNi43MyAxMDIuMDEgNDEwLjIzIDg5LjEgMzg1LjIxIDg5LjFDMzYwLjE5IDg5LjEgMzQxLjc3IDEwMi4zIDM0MS43NyAxMjIuNjNWMjAwLjE4SDMxNy4zVjU5Ljk0SDM0MS43N1Y5MC40N0MzNTIuMjIgNjguNzQgMzcwLjkxIDU2LjY1IDM5NS4zOSA1Ni42NUM0MjguNjYgNTYuNjUgNDUwLjkzIDc4LjY1IDQ1MC45MyAxMTEuOTJaTTUyMS4wNSAxNDIuMTZMNDk3Ljk1IDE1OS4yVjIwMC4xN0g0NzMuNDhWMi4yMUg0OTcuOTVWMTE2LjU5SDUwNEw1NjIuMjkgNTkuOTRINjA0LjM2TDU0MC4yOSAxMjUuMTFMNjA2LjI4IDIwMC4xN0g1NzQuMzlMNTIxLjA1IDE0Mi4xNlpNNjU2Ljg4IDE1NC44MUg2ODEuMDhDNjgxLjA4IDE2NS4yNiA2OTcuMyAxNzIuOTYgNzIwLjEyIDE3Mi45NkM3NDIuOTQgMTcyLjk2IDc1OC42MSAxNjYuOTEgNzU4LjYxIDE1OC4zOEM3NTguNjEgMTQ5LjMxIDc0MS44NCAxNDUuNDYgNzEzLjc5IDE0MS44OEM2ODIuOTkgMTM4LjA0IDY1OS4zNSAxMjUuMTEgNjU5LjM1IDk5LjU0QzY1OS4zNSA3Mi4wNCA2ODYuNTcgNTYuNjUgNzE5LjU3IDU2LjY1Qzc1NS4wNCA1Ni42NSA3ODAuNjEgNzYuNzEgNzgwLjYxIDEwMy4zOEg3NTYuMTRDNzU2LjE0IDk0LjA0IDc0MS4wMiA4Ny4xNyA3MTkuNTcgODcuMTdDNjk4LjEyIDg3LjE3IDY4My44MiA5Mi42NyA2ODMuODIgMTAwLjY1QzY4My44MiAxMDguNjMgNjk5LjQ5IDExMy4wMiA3MjcuODEgMTE2Ljg2Qzc1Ny43OCAxMjAuNzIgNzgzLjA4IDEzMi41NCA3ODMuMDggMTU4LjkzQzc4My4wOCAxODcuMjUgNzU1LjMxIDIwMy40NyA3MTkuODQgMjAzLjQ3QzY4NC4zNyAyMDMuNDcgNjU2Ljg4IDE4Mi4zIDY1Ni44OCAxNTQuOFYxNTQuODFaTTgzNy4yNiA5MS44NVYxNTIuNjFDODM3LjI2IDE2My4wNyA4NDQuMTMgMTY4LjAxIDg1Ny42MSAxNjguMDFIODc4LjIzVjIwMC4xOEg4NTUuMTNDODI3LjA4MyAyMDAuMTggODEzLjA2IDE4Ni43MDcgODEzLjA2IDE1OS43NlY5MS44NUg3ODMuOTJWNTkuOTZIODEzLjA2VjI1LjMxTDgzNy4yNSAxOC43MlY1OS45Nkg4ODAuOTdWOTEuODVIODM3LjI1SDgzNy4yNlpNMTAyMi4wNCA1OS45NFYyMDAuMTdIOTk3Ljg0VjE3MC4yQzk4Ny45NCAxOTEuNjUgOTY5LjggMjAzLjQ3IDk0Ni43IDIwMy40N0M5MTUuMDggMjAzLjQ3IDg5My42MyAxODIuMDIgODkzLjYzIDE0OS4zVjU5Ljk0SDkxOC4xVjE0MC4yM0M5MTguMSAxNTguOTMgOTMzLjUgMTcxLjAzIDk1Ni44NyAxNzEuMDNDOTgwLjI0IDE3MS4wMyA5OTcuODQgMTU4LjY2IDk5Ny44NCAxMzkuNjhWNTkuOTRIMTAyMi4wNFpNMTE4OC4xMSAyLjIxVjIwMC4xOEgxMTYzLjkyVjE2Ny4xOUMxMTUzLjQ3IDE4OS4xOSAxMTMzLjQgMjAzLjQ5IDExMDguMSAyMDMuNDlDMTA2OC41MSAyMDMuNDkgMTAzOS4wOCAxNzEuODcgMTAzOS4wOCAxMzAuMDdDMTAzOS4wOCA4OC4yNyAxMDY4LjUgNTYuNjcgMTEwOC4xIDU2LjY3QzExMzMuMzkgNTYuNjcgMTE1My40NyA3MC45NyAxMTYzLjkyIDkyLjk3VjIuMjNIMTE4OC4xMVYyLjIxWk0xMTYzLjkyIDEzMC4wNkMxMTYzLjkyIDEwNi42OSAxMTQyLjQ3IDg5LjA5IDExMTQuMTUgODkuMDlDMTA4NS44MyA4OS4wOSAxMDY0LjExIDEwNi42OSAxMDY0LjExIDEzMC4wNkMxMDY0LjExIDE1My40MyAxMDg1LjU2IDE3MS4wMyAxMTE0LjE1IDE3MS4wM0MxMTQyLjc0IDE3MS4wMyAxMTYzLjkyIDE1My40MyAxMTYzLjkyIDEzMC4wNlpNMTIwNC42MSAxOC4xNkMxMjA0LjYxIDcuOTcgMTIxMy40MSAwIDEyMjUuNTEgMEMxMjM3LjYxIDAgMTI0Ni4xMyA3Ljk3IDEyNDYuMTMgMTguMTZDMTI0Ni4xMyAyOC4zNSAxMjM3LjMzIDM2LjAzIDEyMjUuNTEgMzYuMDNDMTIxMy42OSAzNi4wMyAxMjA0LjYxIDI4LjMyIDEyMDQuNjEgMTguMTZaTTEyMTMuMTQgNTkuOTRIMTIzNy42MVYyMDAuMTdIMTIxMy4xNFY1OS45NFpNMTI1My44MyAxMzAuMDZDMTI1My44MyA4OC4yNyAxMjg2IDU2LjY2IDEzMjguOSA1Ni42NkMxMzcxLjggNTYuNjYgMTQwMy45NiA4OC4yOCAxNDAzLjk2IDEzMC4wNkMxNDAzLjk2IDE3MS44NCAxMzcxLjUyIDIwMy40NyAxMzI4LjkgMjAzLjQ3QzEyODYuMjggMjAzLjQ3IDEyNTMuODMgMTcxLjg1IDEyNTMuODMgMTMwLjA2Wk0xMzc4LjY3IDEzMC4wNkMxMzc4LjY3IDEwNi42OSAxMzU3LjUgODkuMDkgMTMyOC45IDg5LjA5QzEzMDAuMyA4OS4wOSAxMjc5LjEzIDEwNi42OSAxMjc5LjEzIDEzMC4wNkMxMjc5LjEzIDE1My40MyAxMzAwLjMgMTcxLjAzIDEzMjguOSAxNzEuMDNDMTM1Ny41IDE3MS4wMyAxMzc4LjY3IDE1My40MyAxMzc4LjY3IDEzMC4wNloiLz48L3N2Zz4=" alt="" class="footer__logo" />
+    </div>
+
+    <div class="wrap footer__bottom">
+      <span>© 2026 Think Studio</span>
+      <span class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">LinkedIn</a></span>
+      <a href="#top" class="footer__up">Back to top <span class="footer__upc" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script>
+/* Think Studio v3: interactions
+   GSAP + ScrollTrigger + Lenis from CDN; every feature still works without them. */
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const G = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  if (G) gsap.registerPlugin(ScrollTrigger);
+
+  /* ---------- Smooth scroll ---------- */
+  let lenis = null;
+  if (!reduce && typeof window.Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+    window.__lenis = lenis;
+    if (G) {
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(t => lenis.raf(t * 1000));
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+      requestAnimationFrame(raf);
+    }
+  }
+  const scrollToEl = el => {
+    const y = el.id === 'top' ? 0 : el.getBoundingClientRect().top + window.scrollY - 76;
+    lenis ? lenis.scrollTo(y, { duration: 1.2 }) : window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+  };
+
+  /* ---------- Nav ---------- */
+  const nav = $('#nav');
+  const themed = $$('[data-nav]');
+  const setNavTheme = () => {
+    const probe = nav.offsetHeight / 2;
+    const hit = themed.find(el => { const r = el.getBoundingClientRect(); return r.top <= probe && r.bottom >= probe; });
+    const theme = hit ? hit.dataset.nav : 'light';
+    if (nav.dataset.theme !== theme) nav.dataset.theme = theme;
+  };
+  // Hide on scroll down, show on scroll up
+  let lastY = window.scrollY;
+  const setNavHidden = () => {
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) < 6) return;
+    nav.classList.toggle('is-hidden', y > lastY && y > 140 && !nav.classList.contains('menu-open'));
+    lastY = y;
+  };
+  window.addEventListener('scroll', setNavHidden, { passive: true });
+  window.addEventListener('scroll', setNavTheme, { passive: true });
+  lenis && lenis.on('scroll', setNavTheme);
+  window.addEventListener('resize', setNavTheme);
+  setNavTheme();
+
+  const burger = $('#burger');
+  const closeMenu = () => { nav.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); lenis && lenis.start(); };
+  burger.addEventListener('click', () => {
+    const open = !nav.classList.contains('menu-open');
+    nav.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    lenis && (open ? lenis.stop() : lenis.start());
+  });
+
+  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    const target = id.length > 1 && document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    closeMenu();
+    scrollToEl(target);
+  }));
+
+  const navLinks = $$('.nav__links a');
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) navLinks.forEach(l => l.classList.toggle('is-current', l.getAttribute('href') === '#' + en.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  $$('main > section').forEach(s => io.observe(s));
+
+  /* ---------- Hero video ---------- */
+  const video = $('#hero-video');
+  const pauseBtn = $('#hero-pause');
+  const setPaused = p => {
+    p ? video.pause() : video.play().catch(() => {});
+    pauseBtn.classList.toggle('is-paused', p);
+    pauseBtn.setAttribute('aria-label', p ? 'Play background video' : 'Pause background video');
+  };
+  // Always play by default (the button still lets people pause it)
+  video.muted = true;
+  setPaused(false);
+  video.addEventListener('canplay', () => { if (!pauseBtn.classList.contains('is-paused')) video.play().catch(() => {}); }, { once: true });
+  pauseBtn.addEventListener('click', () => setPaused(!video.paused));
+
+  // Wrap each headline word in a mask so it can rise into place
+  const title = $('#hero-title');
+  // Three fixed lines (split at <br>), each word masked so it can rise into place
+  title.innerHTML = title.innerHTML.split(/<br\s*\/?>/i).map(line =>
+    `<span class="tl">${line.trim().split(/\s+/).map(w => `<span class="wl"><span>${w}</span></span>`).join(' ')}</span>`).join('');
+
+  /* ---------- Who we are: split statement into words for the scroll scrub ---------- */
+  const about = $('#about-text');
+  about.innerHTML = about.textContent.trim().split(/\s+/).map(w => `<span class="w">${w}</span>`).join(' ');
+
+  /* ---------- Motion ---------- */
+  if (!G || reduce) return;
+
+  // Hero intro
+  gsap.timeline({ defaults: { ease: 'power3.out' } })
+    .from('.nav__inner', { y: -10, autoAlpha: 0, duration: .8 }, 0)
+    .fromTo('.hero__media video', { scale: 1.08 }, { scale: 1, duration: 2.2 }, 0)
+    .from('.hero__title .wl > span', { yPercent: 110, duration: 1, stagger: .04 }, .35)
+    .from('.hero__lead, .hero__ctas', { y: 18, autoAlpha: 0, duration: .8, stagger: .1 }, .8)
+    .from('.hero__pause', { autoAlpha: 0, duration: .6 }, 1.1);
+
+  const up = (targets, trigger, extra = {}) => gsap.from(targets, { y: 28, autoAlpha: 0, duration: .9, ease: 'power3.out', stagger: .08, scrollTrigger: { trigger, start: 'top 86%' }, ...extra });
+
+  // Big headings: masked lines rise in, eyebrow and lead follow
+  $$('.bhead').forEach(h => {
+    gsap.timeline({ scrollTrigger: { trigger: h, start: 'top 82%' } })
+      .from($$('.eyebrow', h), { y: 14, autoAlpha: 0, duration: .7, ease: 'power3.out' })
+      .from($$('.ln > span', h), { yPercent: 110, duration: 1.1, stagger: .09, ease: 'power4.out' }, .05)
+      .from($$('.bhead__lead, .sec-lead', h), { y: 20, autoAlpha: 0, duration: .8, ease: 'power3.out' }, .35);
+  });
+
+  // Who we are: words light up as you read down, photo opens, list rises
+  gsap.to('#about-text .w', { color: '#0F1424', stagger: .1, ease: 'none', scrollTrigger: { trigger: '#about-text', start: 'top 78%', end: 'bottom 42%', scrub: true } });
+  gsap.timeline({ scrollTrigger: { trigger: '.about__grid', start: 'top 80%' } })
+    .fromTo('.about__media', { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'power4.inOut' })
+    .fromTo('.about__media img', { scale: 1.2 }, { scale: 1, duration: 1.8, ease: 'power3.out' }, 0)
+    .from('.about__h, .does li', { y: 30, autoAlpha: 0, stagger: .08, duration: .8, ease: 'power3.out' }, .3);
+
+  // Technology expertise: cards rise in, images settle
+  $$('.xcard').forEach((c, i) => {
+    gsap.timeline({ scrollTrigger: { trigger: c, start: 'top 88%' } })
+      .from(c, { y: 48, autoAlpha: 0, duration: .9, ease: 'power3.out', delay: (i % 3) * .1 })
+      .fromTo($('img', c), { scale: 1.18 }, { scale: 1, duration: 1.6, ease: 'power3.out' }, 0);
+  });
+
+  // Assessment: six stage segments light up in turn, orbit turns slowly with scroll
+  gsap.timeline({ scrollTrigger: { trigger: '.assess', start: 'top 65%' } })
+    .from('.sdlc', { scale: .9, autoAlpha: 0, duration: 1, ease: 'power3.out' })
+    .fromTo('.seg', { strokeDashoffset: 54, opacity: .2 }, { strokeDashoffset: 0, opacity: 1, duration: .5, stagger: .18, ease: 'power2.out' }, .3)
+    .from('.sdlc__s', { autoAlpha: 0, duration: .4, stagger: .18 }, .4)
+    .from('.assess__text > *', { y: 26, autoAlpha: 0, stagger: .09, duration: .8, ease: 'power3.out' }, .1);
+  gsap.to('.sdlc__orbit', { rotate: 120, ease: 'none', scrollTrigger: { trigger: '.assess', start: 'top bottom', end: 'bottom top', scrub: true } });
+
+  // What you can expect
+  up('.promise', '.promises', { stagger: .1, y: 40 });
+
+  // Footer: question rises line by line, e-mail row follows, then the wordmark draws up
+  gsap.timeline({ scrollTrigger: { trigger: '.footer', start: 'top 75%' } })
+    .from('.footer__title .ln > span', { yPercent: 110, duration: 1.1, stagger: .09, ease: 'power4.out' })
+    .from('.footer__cta', { y: 20, autoAlpha: 0, duration: .8, ease: 'power3.out' }, .3);
+  gsap.fromTo('.footer__logo', { clipPath: 'inset(100% 0% 0% 0%)', yPercent: 30 }, {
+    clipPath: 'inset(0% 0% 0% 0%)', yPercent: 0, ease: 'none',
+    scrollTrigger: { trigger: '.footer__mark', start: 'top 95%', end: 'bottom bottom', scrub: true },
+  });
+
+  window.addEventListener('load', () => ScrollTrigger.refresh());
+})();
+
+</script>
+</body>
+</html>
